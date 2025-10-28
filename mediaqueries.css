@@ -1,0 +1,109 @@
+/* TABLET/SMALL DESKTOP LAYOUT (Max-width: 1200px) */
+
+@media screen and (max-width: 1200px) {
+  section {
+    padding-top: 8vh;
+    margin: 0 5%;
+    box-sizing: border-box;
+    min-height: fit-content;
+    scroll-margin-top: 0;
+  }
+  #home {
+    /* Force profile content to stack vertically */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 13vh 5rem 0 5rem;
+  }
+  .section-text {
+    text-align: center;
+  }
+  .section-text-p1,
+  .title {
+    text-align: center;
+  }
+  #home .title {
+    font-size: 2rem;
+    text-align: center;
+  }
+  #socials-container {
+    justify-content: center;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+  h2.subtitle {
+    font-size: 1.2rem;
+  }
+  h3.subtitle {
+    font-size: 1rem;
+  }
+  .section-pic-container {
+    /* Reduce size of profile picture container */
+    max-width: 300px;
+    width: 50vw;
+    max-height: 400px;
+    height: 50vw;
+    margin: 1rem auto 3rem auto;
+  }
+  #about {
+    /* Adjust scroll offset for sticky navbar jump links */
+    scroll-margin-top: 4vh;
+  }
+  .form-container {
+    font-size: 15px;
+    margin-top: 2vh;
+  }
+  .form-control {
+    font-size: 10px;
+  }
+}
+
+/* MOBILE LAYOUT (Max-width: 768px) */
+
+@media screen and (max-width: 768px) {
+  /* Scale down main section titles */
+  .title {
+    font-size: 1.5rem;
+  }
+  /* Reduce p1 size */
+  .section-text-p1 {
+    font-size: 1rem;
+  }
+  /* Reduce h2 size */
+  h2 {
+    font-size: 1.2rem;
+  }
+  /* Scale down tertiary titles (H3s) */
+  h3.subtitle {
+    font-size: 1rem;
+  }
+  section {
+    margin: 0 1rem;
+    min-height: fit-content;
+    height: auto;
+  }
+  /* Tighten profile padding for mobile */
+  #home {
+    padding: 8vh 1rem 0 1rem;
+    flex-direction: column;
+    height: auto;
+  }
+  .section-pic-container {
+    margin-top: 5px;
+  }
+  /* Increase touch target size for social icons */
+  .icon {
+    width: 50px;
+    height: 50px;
+  }
+  /* Stack form elements for single column view */
+  .form-row {
+    flex-direction: column;
+  }
+  .col-md-6 {
+    max-width: 100%;
+  }
+}

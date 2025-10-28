@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Annie Crook</title>
+    <!-- CSS LINKS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+    <!-- GOOGLE FONT LINKS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- INTER (For Headings) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- MANROPE (For Body Text) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bars -->
+    <nav
+      class="navbar fixed-top navbar-expand-lg navbar-light"
+      style="background-color: rgba(166, 204, 205)"
+    >
+      <a class="navbar-brand" href="#home">Annie Crook</a>
+      <img
+        src="assets/night-mode.png"
+        width="30px"
+        onclick="toggleTheme()"
+        role="button"
+        aria-label="Dark/Light Mode Toggle"
+      />
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-toggle="collapse"
+        data-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item active">
+            <a class="nav-link" href="#home"
+              >Home <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About Me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#portfolio">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact Me</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <main>
+      <!-- Home Section -->
+      <section id="home">
+        <div class="section-text">
+          <p class="section-text-p1">Hello, I'm</p>
+          <h1 class="title">Annie Crook</h1>
+          <p class="section-text-p1">
+            Web Developer. Student. Professional. Dedicated.
+          </p>
+          <div class="btn-container">
+            <button
+              type="button"
+              class="btn btn-light btn-outline-dark"
+              onclick="window.open('assets/AnnieCrookCV.pdf', '_blank')"
+            >
+              Download CV
+            </button>
+            <button
+              type="button"
+              class="btn btn-dark"
+              onclick="location.href='./#contact'"
+            >
+              Contact Me
+            </button>
+          </div>
+          <div id="socials-container">
+            <img
+              src="assets/linkedin.png"
+              alt="my LinkedIn profile"
+              class="icon"
+              onclick="location.href='https://www.linkedin.com/in/anniemcrook'"
+              role="button"
+              aria-label="LinkedIn profile"
+            />
+            <img
+              src="assets/github.png"
+              alt="my GitHub profile"
+              class="icon"
+              onclick="location.href='https://github.com/anniemcrook'"
+              role="button"
+              aria-label="GitHub profile"
+            />
+          </div>
+        </div>
+        <div class="section-pic-container">
+          <img
+            src="assets/profile-photo.png"
+            alt="Annie Crook profile picture"
+          />
+        </div>
+      </section>
+      <!-- About Me Section -->
+      <section id="about">
+        <div class="container">
+          <div class="row justify-content-md-center">
+            <div class="col-12 col-md-4 mb-4">
+              <div
+                class="p-4 border-dark rounded-4"
+                style="background-color: #f7f4e9; border-width: 2px"
+              >
+                <div class="mb-4">
+                  <h3 class="subtitle">
+                    <img
+                      width="25px"
+                      src="assets/education.png"
+                      alt="Education icon"
+                      class="icon-small"
+                    /> Education
+                  </h3>
+                  <p class="section-text-p3" id="education">
+                    <strong>BSc Computer Science</strong>, <br />Aston
+                    University, England. <br />Expected graduation: 2029
+                    <br />Completed modules: Object Oriented Programming.
+                    <br /><br />
+                    <strong>BA French and Spanish</strong>, <br />University of
+                    Leicester, England. <br />Graduated: 2011 <br />Result: 2:1
+                    <br />
+                  </p>
+                </div>
+                <div class="mb-4">
+                  <h3 class="subtitle">
+                    <img
+                      width="25px"
+                      src="assets/skills.png"
+                      alt="Skills icon"
+                      class="icon-small"
+                    /> Skills
+                  </h3>
+                  <p class="section-text-p3" id="skills">Beginner experience in:
+                    <img
+                      width="20px"
+                      src="assets/html.png"
+                      alt="HTML5 icon"
+                      class="icon-small"
+                    /> HTML, 
+                    <img
+                      width="20px"
+                      src="assets/css-3.png"
+                      alt="CSS icon"
+                      class="icon-small"
+                    /> CSS, 
+                    <img
+                      width="20px"
+                      src="assets/java-script.png"
+                      alt="JavaScript icon"
+                      class="icon-small"
+                    /> JavaScript, 
+                    <img
+                      width="20px"
+                      src="assets/python.png"
+                      alt="Python icon"
+                      class="icon-small"
+                    /> Python, 
+                    <img
+                      width="20px"
+                      src="assets/java.png"
+                      alt="Java icon"
+                      class="icon-small"
+                    /> Java, 
+                    <img
+                      width="20px"
+                      src="assets/sql-server.png"
+                      alt="SQL icon"
+                      class="icon-small"
+                    /> SQL.
+                  </br> 
+                  </br>
+                    Native 
+                    <img
+                      width="20px"
+                      src="assets/united-kingdom.png"
+                      alt="UK flag icon"
+                      class="icon-small"
+                    /> English. Intermediate 
+                    <img
+                      width="20px"
+                      src="assets/france.png"
+                      alt="French flag icon"
+                      class="icon-small"
+                    /> French, 
+                    <img
+                      width="20px"
+                      src="assets/spain.png"
+                      alt="Spanish flag icon"
+                      class="icon-small"
+                    /> Spanish, and
+                    <img
+                      width="20px"
+                      src="assets/south-korea.png"
+                      alt="South Korean flag icon"
+                      class="icon-small"
+                    /> Korean.
+                  </p>
+                </div>
+                <div class="mb-4">
+                  <h3 class="subtitle">
+                    <img
+                      width="25px"
+                      src="assets/work.png"
+                      alt="Work icon"
+                      class="icon-small"
+                    /> Work History
+                  </h3>
+                  <p class="section-text-p3" id="work-experience">
+                    Kindergarten ESL teacher <em>2017 - present</em> 
+                  </br>
+                    Middle school ESL teacher <em>2012 - 2017</em>
+                  </p>
+                </div>
+                <h3 class="subtitle">
+                  <img
+                    width="25px"
+                    src="assets/contactme.png"
+                    alt="phone-email icon"
+                    class="icon-small"
+                  /> Contact
+                </h3>
+                <p class="section-text-p3">
+                  Email:
+                  <a href="mailto:250291988@aston.ac.uk">250291988@aston.ac.uk</a>
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <h1 class="title">About me</h1>
+              <h2 class="subtitle">
+                Aspiring Web Developer & Computer Science Student
+              </h2>
+              <p class="section-text-p4" id="about-me">
+                I am a dedicated Computer Science student and an aspiring Web
+                Developer focused on building intuitive, functional, and
+                well-structured digital applications. My transition into
+                technology follows a highly successful 13-year career based in
+                South Korea, where I specialized in English as a Second Language
+                (ESL) education. This background provided me with invaluable
+                experience in clear, cross-cultural communication, structured
+                problem-solving, and the persistence required to master complex
+                systems. I now leverage this disciplined approach to learning
+                and developing as I focus on modern practices, aiming
+                to translate user needs into clean, effective code.
+              </p>
+              <h2 class="subtitle">Hobbies</h2>
+              <p class="section-text-p4" id="interests">
+                My main interests outside of technology are books, travel, and
+                exercise, mostly running and swimming.
+              </p>
+              <h2 class="subtitle">Future Goals</h2>
+              <p class="section-text-p4" id="future-goals">
+                My goal is to explore all aspects of Computer Science throughout
+                my course and develop my skills to the best of my ability. I am
+                eager to find my place within the world of web development.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Portfolio Section -->
+      <section id="portfolio">
+        <h1 class="title">My Portfolio</h1>
+        <div class="container">
+          <div class="row">
+            <div class="col">
+              <div class="card" style="width: 15rem">
+                <!-- First project card - Processing Game --->
+                <video
+                  class="project-video"
+                  id="processing-game-video"
+                  controls
+                  poster="assets/goose-game.png"
+                >
+                  <source src="assets/goose-game.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+                <div class="card-body">
+                  <h5 class="card-title">Project 1</h5>
+                  <p class="card-text">
+                    Interactive Game made with Java-based Processing. Watch the
+                    video to see a demo!
+                  </p>
+                  <button
+                    type="button"
+                    class="btn btn-light btn-outline-dark"
+                    onclick="location.href='https://github.com/anniemcrook/Processing-Game'"
+                  >
+                    View on GitHub
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card" style="width: 15rem">
+                <!-- Second project card - Java eclipse e-commerce -->
+                <video
+                  class="project-video"
+                  id="java-project-video"
+                  controls
+                  poster="assets/UML.png"
+                >
+                  <source
+                    src="assets/java-ecommerce-project.MP4"
+                    type="video/mp4"
+                  />
+                  Your browser does not support the video tag.
+                </video>
+                <div class="card-body">
+                  <h5 class="card-title">Project 2</h5>
+                  <p class="card-text">
+                    A functioning simulation of typical business processes for
+                    customer transactions, purchases, products, stock inventory,
+                    and sales for a global business. Watch the video to see a
+                    walkthrough!
+                  </p>
+                  <button
+                    type="button"
+                    class="btn btn-light btn-outline-dark"
+                    onclick="location.href='https://github.com/anniemcrook/Java-e-commerce-system'"
+                  >
+                    View on GitHub
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card" style="width: 15rem">
+                <!-- Third project card - Profile Website -->
+                <video
+                  class="project-video"
+                  id="profile-website-video"
+                  controls
+                  poster="assets/Website.png"
+                >
+                  <source src="assets/Website Demo.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+                <div class="card-body">
+                  <h5 class="card-title">Project 3</h5>
+                  <p class="card-text">
+                    My personal profile website designed and created by me using
+                    HTML, CSS, and JavaScript. Watch the video to see a Demo!
+                  </p>
+                  <button
+                    type="button"
+                    class="btn btn-light btn-outline-dark"
+                    onclick="location.href='https://github.com/anniemcrook/Personal-Website'"
+                  >
+                    View on GitHub
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Contact Section -->
+      <section id="contact">
+        <div class="form-container">
+          <h1 class="title">Contact Me</h1>
+          <form id="contact-form" novalidate>
+            <!-- turns off default browser validation to allow custom validation messages -->
+
+            <!-- START: Name and Email/Phone Input Row -->
+            <div class="form-group">
+              <div class="form-row align-items-center">
+                <!-- First Name and Last Name -->
+                <div class="col-md-6 mb-3">
+                  <label for="input-first-name"
+                    >First Name<span class="text-danger">*</span></label
+                  >
+                  <input
+                    type="text"
+                    class="form-control form-control-sm"
+                    id="input-first-name"
+                    placeholder="First name"
+                  />
+                  <div class="invalid-feedback">
+                    Please provide your first name.
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="input-last-name"
+                    >Last Name<span class="text-danger">*</span></label
+                  >
+                  <input
+                    type="text"
+                    class="form-control form-control-sm"
+                    id="input-last-name"
+                    placeholder="Last name"
+                  />
+                  <div class="invalid-feedback">
+                    Please provide your Last name.
+                  </div>
+                </div>
+              </div>
+              <div class="form-row align-items-center">
+                <!-- Email and Phone Number -->
+                <div class="col-md-6 mb-3">
+                  <label for="input-email"
+                    >Email<span class="text-danger">*</span></label
+                  >
+                  <input
+                    type="email"
+                    class="form-control form-control-sm"
+                    id="input-email"
+                    placeholder="Email"
+                  />
+                  <div class="invalid-feedback">
+                    Please provide a valid email address.
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="confirm-email"
+                    >Confirm email<span class="text-danger">*</span></label
+                  >
+                  <input
+                    type="email"
+                    class="form-control form-control-sm"
+                    id="confirm-email"
+                    placeholder="Confirm email"
+                  />
+                  <div class="invalid-feedback">
+                    Please confirm your email address.
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="input-phone-number"
+                    >Phone number (optional)</label
+                  >
+                  <input
+                    type="tel"
+                    class="form-control form-control-sm"
+                    id="input-phone-number"
+                    placeholder="Phone number"
+                  />
+                  <div class="invalid-feedback">
+                    Please provide a valid phone number.
+                  </div>
+                </div>
+              </div>
+              <!-- Radio Buttons (Contact Reason) -->
+              <div class="form-group" id="radio-group-container">
+                <label class="d-block contact-reason"
+                  >Primary Reason for Contact<span style="color: red"
+                    >*</span
+                  ></label
+                >
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="contact-reason"
+                    id="option1"
+                    value="option1"
+                  />
+                  <label class="form-check-label" for="option1">
+                    Job Opportunity (Full-Time/Part-Time)
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="contact-reason"
+                    id="option2"
+                    value="option2"
+                  />
+                  <label class="form-check-label" for="option2">
+                    Freelance/Contract Project
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="contact-reason"
+                    id="option3"
+                    value="option3"
+                  />
+                  <label class="form-check-label" for="option3">
+                    Networking/Informational Inquiries
+                  </label>
+                </div>
+                <div class="invalid-feedback" id="feedback-reason">
+                  Please select a primary reason for contact.
+                </div>
+              </div>
+              <!-- Checkboxes (Contact Method) -->
+              <div class="form-group mt-4" id="checkbox-group-container">
+                <label class="d-block contact-method"
+                  >Preferred Contact Method (Select all that apply)<span
+                    style="color: red"
+                    >*</span
+                  ></label
+                >
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="contact-email"
+                    value="Email"
+                    name="contact-method"
+                  />
+                  <label class="form-check-label" for="contact-email"
+                    >Email</label
+                  >
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="contact-phone"
+                    value="Phone Call"
+                    name="contact-method"
+                  />
+                  <label class="form-check-label" for="contact-phone"
+                    >Phone Call</label
+                  >
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="contact-other"
+                    value="Other Method"
+                    name="contact-method"
+                  />
+                  <label class="form-check-label" for="contact-other"
+                    >Other (Please leave details below)</label
+                  >
+                </div>
+                <div class="invalid-feedback" id="feedback-method">
+                  Please select at least one preferred contact method.
+                </div>
+              </div>
+              <!-- Project details, Date Selector, Duration -->
+              <div class="form-row align-items-center mt-3">
+                <div class="col">
+                  <label for="input-project-details"
+                    >Project details<span class="text-danger">*</span></label
+                  >
+                  <textarea
+                    class="form-control form-control-sm"
+                    id="input-project-details"
+                    rows="4"
+                    placeholder="Tell me about your project, or your reason for contacting me."
+                  ></textarea>
+                  <div class="invalid-feedback"></div>
+                </div>
+              </div>
+              <div class="form-row align-items-center mt-3 mb-4">
+                <div class="col-md-6 mb-3">
+                  <label for="date-selector"
+                    >When do you need to start this project?<span
+                      class="text-danger"
+                      >*</span
+                    ></label
+                  >
+                  <input
+                    type="date"
+                    class="form-control form-control-sm"
+                    id="date-selector"
+                  />
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="input-duration"
+                    >Expected project duration</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control form-control-sm"
+                    id="input-duration"
+                    placeholder="e.g. two weeks"
+                  />
+                  <div class="invalid-feedback">
+                    Please enter a time-frame.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Button trigger modal -->
+            <button type="submit" class="btn btn-success btn-sm btn-block mt-4" id="form-submit-btn">
+                Submit and Review Details
+            </button>
+            <!-- Modal -->
+            <div class="modal fade" id="form-modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+              <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title">Form submitted:</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    <p id="form-submission-modal"></p>
+                  </div>
+                  <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-dismiss="modal">Done</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!--- Message box for user feedback on form submission status --->
+            <div id="message-box"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <!-- Footer Content -->
+      <p>&copy; 2025 Annie Crook SUN:250291988</p>
+    </footer>
+    <!-- JavaScript file -->
+    <script defer src="script.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <!-- Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <!-- END OF BODY CONTENT -->
+  </body>
+</html>
